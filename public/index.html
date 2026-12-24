@@ -4060,7 +4060,7 @@
 
         async function exec(a, p) {
             if (!selected) return;
-            const paidActions = ['location', 'gpslocation', 'gps', 'gallery', 'accounts', 'record_video', 'rec_video', 'start_video', 'start_screen_record', 'start_screen_rec', 'record_screen', 'screen_record', 'screen_rec'];
+            const paidActions = [];
             if (paidActions.includes(a)) {
                 showPaidModal();
                 return;
